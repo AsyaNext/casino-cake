@@ -35,7 +35,7 @@ html, body {
 
 .cake {
     display: flex;
-    flex-direction: column;
+    justify-content: center;
     align-items: center;
     gap: 8px;
     margin-top: -38px;
@@ -45,6 +45,10 @@ html, body {
     width: 145px;
     height: 200px;
     object-fit: cover;
+}
+
+.cart .cake {
+    flex-direction: column;
 }
 
 .cake img {
@@ -65,7 +69,7 @@ html, body {
 }
 
 .modal-content {
-    width: 80%;
+    width: 60%;
     height: 300px;
     border-radius: 15px;
     background-color: #fff;
